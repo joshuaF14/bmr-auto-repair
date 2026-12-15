@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>BMR Auto Repair | Norcross, GA</title>
+  <meta name="description" content="BMR Auto Repair en Norcross, GA. Taller mecánico especializado en autos europeos y americanos. Hablamos español.">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+
+  <!-- Tipografía -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ===================== BARRA DE NAVEGACIÓN ===================== -->
+  <header class="navbar" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="nav-brand" aria-label="BMR Auto Repair">
+        <img src="assets/favicon.png" alt="" class="nav-icon">
+        <span>BMR <strong>Auto Repair</strong></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#servicios" data-i18n="nav.services">Servicios</a>
+        <a href="#especialidad" data-i18n="nav.specialty">Especialidad</a>
+        <a href="#citas" data-i18n="nav.appointments">Citas</a>
+        <a href="#horario" data-i18n="nav.hours">Horario</a>
+        <a href="#ubicacion" data-i18n="nav.location">Ubicación</a>
+        <a href="#empleo" data-i18n="nav.jobs">Empleo</a>
+      </nav>
+
+      <div class="nav-actions">
+        <!-- Botón de idioma -->
+        <div class="lang-switch" role="group" aria-label="Idioma / Language">
+          <button type="button" data-lang="es" class="active">ES</button>
+          <button type="button" data-lang="en">EN</button>
+        </div>
+        <button class="menu-toggle" id="menuToggle" aria-label="Menú" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================== PORTADA ===================== -->
+  <section class="hero">
+    <div class="hero-stripe" aria-hidden="true"></div>
+    <div class="container hero-inner">
+      <img src="assets/logo.png" alt="BMR Auto Repair" class="hero-logo">
+
+      <p class="hero-tagline" data-i18n="hero.tagline">Ayudamos a que tu carro vuelva al camino</p>
+      <p class="hero-badges">
+        <span class="badge gold" data-i18n="hero.spanish">Hablamos Español</span>
+        <span class="badge" data-i18n="hero.guaranteed">Trabajo Garantizado</span>
+        <span class="badge" id="openStatus">&nbsp;</span>
+      </p>
+
+    </div>
+  </section>
+
+  <!-- ===================== SERVICIOS ===================== -->
+  <section class="section" id="servicios">
+    <div class="container">
+      <p class="eyebrow" data-i18n="services.eyebrow">Trabajo garantizado</p>
+      <h2 class="section-title" data-i18n="services.title">Nuestros servicios</h2>
+      <p class="section-sub" data-i18n="services.sub">Todo lo que tu carro necesita, en un solo lugar.</p>
+
+      <div class="services-grid">
+        <!-- Para agregar un servicio: copia un <article> completo y agrega sus textos en js/translations.js -->
+        <article class="service-card">
+          <div class="service-icon"><svg viewBox="0 0 24 24"><path d="M4 18h3a3 3 0 0 0 6 0h1M8 18V8l4-4h6v6"/><circle cx="18" cy="15" r="2"/><path d="M18 17v3M15 15h-2"/></svg></div>
+          <h3 data-i18n="svc.emissions.title">Reparación de emisiones</h3>
+          <p data-i18n="svc.emissions.desc">Diagnóstico y reparación para que tu vehículo pase la inspección de emisiones.</p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4M7 12l3-3 2 2 4-4"/></svg></div>
+          <h3 data-i18n="svc.diagnostic.title">Diagnóstico computarizado</h3>
+          <p data-i18n="svc.diagnostic.desc">Escáner profesional para encontrar la falla exacta y no adivinar.</p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 4v2M12 18v2M4 12h2M18 12h2"/></svg></div>
+          <h3 data-i18n="svc.brakes.title">Frenos</h3>
+          <p data-i18n="svc.brakes.desc">Pastillas, discos, calipers y líquido de frenos para que frenes seguro.</p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon"><svg viewBox="0 0 24 24"><path d="M12 3v3M9 6h6M10 6v3l-2 1 8 2-8 2 8 2-8 2 2 1v3M14 21h-4"/></svg></div>
+          <h3 data-i18n="svc.suspension.title">Suspensión</h3>
+          <p data-i18n="svc.suspension.desc">Amortiguadores, struts, rótulas y terminales para un manejo firme y cómodo.</p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></div>
+          <h3 data-i18n="svc.tuneup.title">Afinación (Tune Up)</h3>
+          <p data-i18n="svc.tuneup.desc">Bujías, filtros y ajustes para que el motor rinda como debe.</p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></svg></div>
+          <h3 data-i18n="svc.rebuild.title">Reconstrucción de transmisiones, motores y diferenciales</h3>
+          <p data-i18n="svc.rebuild.desc">Trabajo pesado hecho con experiencia, desde el diagnóstico hasta la entrega.</p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon"><svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></div>
+          <h3 data-i18n="svc.electrical.title">Sistema eléctrico y electrónico</h3>
+          <p data-i18n="svc.electrical.desc">Baterías, alternadores, arranques, cableado y fallas electrónicas.</p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon"><svg viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="m10.8 12.2 8.2-8.2M16 7l2 2M14 9l2 2"/></svg></div>
+          <h3 data-i18n="svc.programming.title">Programación de llaves, módulos y PCM</h3>
+          <p data-i18n="svc.programming.desc">Reprogramación de llaves, módulos de control y computadora del motor.</p>
+        </article>
+      </div>
+
+      <div class="quote-box">
+        <p data-i18n="services.quote">¿Necesitas un presupuesto? Llámanos y con gusto te atendemos.</p>
+        <div class="quote-actions">
+          <a href="tel:+17708261107" class="btn btn-gold btn-sm">David · 770-826-1107</a>
+          <a href="tel:+16789335583" class="btn btn-gold btn-sm">Alex · 678-933-5583</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== ESPECIALIDAD ===================== -->
+  <section class="section section-dark" id="especialidad">
+    <div class="container">
+      <p class="eyebrow" data-i18n="spec.eyebrow">Nuestra especialidad</p>
+      <h2 class="section-title" data-i18n="spec.title">Autos europeos, americanos y asiáticos</h2>
+      <p class="section-sub" data-i18n="spec.sub">Trabajamos todo tipo de carros y somos especialistas en marcas europeas, americanas y asiáticas.</p>
+
+      <div class="spec-grid">
+        <div class="spec-card">
+          <h3 data-i18n="spec.european">Europeos</h3>
+          <ul class="brand-list">
+            <li>BMW</li><li>Mercedes-Benz</li><li>Audi</li><li>Volkswagen</li><li>Mini</li><li>Volvo</li>
+          </ul>
+        </div>
+        <div class="spec-card">
+          <h3 data-i18n="spec.american">Americanos</h3>
+          <ul class="brand-list">
+            <li>Ford</li><li>Chevrolet</li><li>GMC</li><li>Dodge</li><li>Jeep</li><li>Cadillac</li>
+          </ul>
+        </div>
+        <div class="spec-card">
+          <h3 data-i18n="spec.asian">Asiáticos</h3>
+          <ul class="brand-list">
+            <li>Toyota</li><li>Honda</li><li>Nissan</li><li>Kia</li><li>Mazda</li><li>Lexus</li><li>Infiniti</li>
+          </ul>
+        </div>
+      </div>
+      <p class="spec-note" data-i18n="spec.note">¿Tu marca no aparece? Llámanos, también la trabajamos.</p>
+    </div>
+  </section>
+
+  <!-- ===================== AUTOS USADOS ===================== -->
+  <section class="used-cars">
+    <div class="container used-inner">
+      <div>
+        <h2 data-i18n="used.title">Compra y venta de autos usados</h2>
+        <p data-i18n="used.desc">¿Buscas carro o quieres vender el tuyo? Pregúntanos.</p>
+      </div>
+      <a href="tel:+17708261107" class="btn btn-dark" data-i18n="used.cta">Llamar ahora</a>
+    </div>
+  </section>
+
+  <!-- ===================== AGENDAR CITA ===================== -->
+  <!-- La lógica de este formulario está en js/forms.js -->
+  <section class="section" id="citas">
+    <div class="container form-layout">
+      <div class="form-intro">
+        <p class="eyebrow left" data-i18n="appt.eyebrow">Agenda tu cita</p>
+        <h2 class="section-title left" data-i18n="appt.title">Solicita una cita</h2>
+        <p class="form-lead" data-i18n="appt.lead">Cuéntanos qué necesita tu carro y cuándo te queda bien traerlo. Te llamamos para confirmar el día y la hora.</p>
+        <ul class="form-steps">
+          <li><span>1</span><span data-i18n="appt.step1">Llenas el formulario</span></li>
+          <li><span>2</span><span data-i18n="appt.step2">Te llamamos para confirmar</span></li>
+          <li><span>3</span><span data-i18n="appt.step3">Traes tu carro al taller</span></li>
+        </ul>
+      </div>
+
+      <form class="bmr-form" id="appointmentForm" data-form-type="appointment" novalidate>
+        <div class="form-notice" data-form-notice hidden></div>
+
+        <fieldset>
+          <legend data-i18n="appt.contact">Tus datos</legend>
+          <div class="form-row">
+            <div class="field">
+              <label for="ap-name" data-i18n="field.name">Nombre completo</label>
+              <input id="ap-name" name="name" type="text" autocomplete="name" maxlength="80" required>
+              <p class="field-error" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="ap-phone" data-i18n="field.phone">Teléfono</label>
+              <input id="ap-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="(770) 000-0000" maxlength="20" required>
+              <p class="field-error" aria-live="polite"></p>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label for="ap-email"><span data-i18n="field.email">Correo</span> <small data-i18n="field.optional">(opcional)</small></label>
+              <input id="ap-email" name="email" type="email" autocomplete="email" maxlength="120">
+              <p class="field-error" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="ap-contact" data-i18n="field.contactPref">¿Cómo prefieres que te contactemos?</label>
+              <select id="ap-contact" name="contactPreference" required>
+                <option value="call" data-i18n="opt.call">Llamada</option>
+                <option value="text" data-i18n="opt.text">Mensaje de texto</option>
+                <option value="whatsapp">WhatsApp</option>
+              </select>
+              <p class="field-error" aria-live="polite"></p>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend data-i18n="appt.vehicle">Tu vehículo</legend>
+          <div class="form-row three">
+            <div class="field">
+              <label for="ap-year" data-i18n="field.year">Año</label>
+              <select id="ap-year" name="vehicleYear" required data-year-select>
+                <option value="" data-i18n="opt.select">Selecciona</option>
+              </select>
+              <p class="field-error" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="ap-make" data-i18n="field.make">Marca</label>
+              <input id="ap-make" name="vehicleMake" type="text" maxlength="40" list="makesList" data-i18n-placeholder="ph.make" placeholder="Ej. Toyota" required>
+              <p class="field-error" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="ap-model" data-i18n="field.model">Modelo</label>
+              <input id="ap-model" name="vehicleModel" type="text" maxlength="40" data-i18n-placeholder="ph.model" placeholder="Ej. Camry" required>
+              <p class="field-error" aria-live="polite"></p>
+            </div>
+          </div>
+          <datalist id="makesList">
+            <option value="Acura"><option value="Audi"><option value="BMW"><option value="Buick"><option value="Cadillac">
+            <option value="Chevrolet"><option value="Chrysler"><option value="Dodge"><option value="Ford"><option value="GMC">
+            <option value="Honda"><option value="Hyundai"><option value="Infiniti"><option value="Jeep"><option value="Kia">
+            <option value="Land Rover"><option value="Lexus"><option value="Mazda"><option value="Mercedes-Benz"><option value="Mini">
+            <option value="Mitsubishi"><option value="Nissan"><option value="Porsche"><option value="Ram"><option value="Subaru">
+            <option value="Tesla"><option value="Toyota"><option value="Volkswagen"><option value="Volvo">
+          </datalist>
+        </fieldset>
+
+        <fieldset>
+          <legend data-i18n="appt.service">Servicio</legend>
+          <div class="field">
+            <label for="ap-service" data-i18n="field.service">¿Qué servicio necesitas?</label>
+            <select id="ap-service" name="service" required>
+              <option value="" data-i18n="opt.select">Selecciona</option>
+              <option value="emissions" data-i18n="svc.emissions.title">Reparación de emisiones</option>
+              <option value="diagnostic" data-i18n="svc.diagnostic.title">Diagnóstico computarizado</option>
+              <option value="brakes" data-i18n="svc.brakes.title">Frenos</option>
+              <option value="suspension" data-i18n="svc.suspension.title">Suspensión</option>
+              <option value="tuneup" data-i18n="svc.tuneup.title">Afinación (Tune Up)</option>
+              <option value="rebuild" data-i18n="svc.rebuild.title">Reconstrucción de transmisiones, motores y diferenciales</option>
+              <option value="electrical" data-i18n="svc.electrical.title">Sistema eléctrico y electrónico</option>
+              <option value="programming" data-i18n="svc.programming.title">Programación de llaves, módulos y PCM</option>
+              <option value="other" data-i18n="opt.otherUnsure">Otro / no estoy seguro</option>
+            </select>
+            <p class="field-error" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="ap-desc"><span data-i18n="field.problem">Describe el problema</span> <small data-i18n="field.optional">(opcional)</small></label>
+            <textarea id="ap-desc" name="description" rows="3" maxlength="600" data-i18n-placeholder="ph.problem" placeholder="Ej. Hace ruido al frenar, se prendió la luz del motor..."></textarea>
+            <p class="field-hint"><span data-count-for="ap-desc">0</span>/600</p>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend data-i18n="appt.when">¿Cuándo te queda bien?</legend>
+          <div class="form-row">
+            <div class="field">
+              <label for="ap-date" data-i18n="field.date">Día preferido</label>
+              <input id="ap-date" name="preferredDate" type="date" required>
+              <p class="field-error" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="ap-time" data-i18n="field.time">Hora preferida</label>
+              <select id="ap-time" name="preferredTime" required disabled>
+                <option value="" data-i18n="opt.pickDateFirst">Primero elige el día</option>
+              </select>
+              <p class="field-error" aria-live="polite"></p>
+            </div>
+          </div>
+        </fieldset>
+
+        <!-- Trampa para bots: las personas no ven este campo -->
+        <div class="hp-field" aria-hidden="true">
+          <label for="ap-website">Website</label>
+          <input id="ap-website" name="website" type="text" tabindex="-1" autocomplete="off">
+        </div>
+
+        <label class="check">
+          <input type="checkbox" name="consent" required>
+          <span data-i18n="field.consentAppt">Acepto que BMR Auto Repair me contacte sobre esta solicitud.</span>
+        </label>
+        <p class="field-error consent-error" aria-live="polite"></p>
+
+        <button type="submit" class="btn btn-gold form-submit">
+          <span data-i18n="appt.submit">Solicitar cita</span>
+        </button>
+        <p class="form-footnote" data-i18n="appt.footnote">La cita queda confirmada cuando te llamemos.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===================== HORARIO Y UBICACIÓN ===================== -->
+  <section class="section" id="horario">
+    <div class="container info-grid">
+      <div class="hours-card">
+        <p class="eyebrow" data-i18n="hours.eyebrow">Te esperamos</p>
+        <h2 class="section-title left" data-i18n="hours.title">Horario</h2>
+        <!-- data-day: 0 = domingo, 1 = lunes ... 6 = sábado (se usa para resaltar el día de hoy) -->
+        <table class="hours-table">
+          <tr data-day="1"><td data-i18n="day.mon">Lunes</td><td>8:00 a.m. – 6:00 p.m.</td></tr>
+          <tr data-day="2"><td data-i18n="day.tue">Martes</td><td>8:00 a.m. – 6:00 p.m.</td></tr>
+          <tr data-day="3"><td data-i18n="day.wed">Miércoles</td><td>8:00 a.m. – 6:00 p.m.</td></tr>
+          <tr data-day="4"><td data-i18n="day.thu">Jueves</td><td>8:00 a.m. – 6:00 p.m.</td></tr>
+          <tr data-day="5"><td data-i18n="day.fri">Viernes</td><td>8:00 a.m. – 6:00 p.m.</td></tr>
+          <tr data-day="6"><td data-i18n="day.sat">Sábado</td><td>8:00 a.m. – 4:00 p.m.</td></tr>
+          <tr data-day="0"><td data-i18n="day.sun">Domingo</td><td data-i18n="hours.closed">Cerrado</td></tr>
+        </table>
+
+        <div class="contact-list" id="ubicacion">
+          <p>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
+            5210 Buford Hwy, Norcross, GA 30071
+          </p>
+          <p>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+            <a href="mailto:bmrauto01@gmail.com">bmrauto01@gmail.com</a>
+          </p>
+          <a class="btn btn-gold" target="_blank" rel="noopener"
+             href="https://www.google.com/maps/dir/?api=1&destination=5210+Buford+Hwy,+Norcross,+GA+30071"
+             data-i18n="map.directions">Abrir en Google Maps</a>
+        </div>
+      </div>
+
+      <div class="map-wrap">
+        <iframe
+          title="Mapa BMR Auto Repair"
+          src="https://www.google.com/maps?q=5210+Buford+Hwy,+Norcross,+GA+30071&output=embed"
+          loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== EMPLEO PARA MECÁNICOS ===================== -->
+  <!-- La lógica de este formulario está en js/forms.js -->
+  <section class="section section-dark" id="empleo">
+    <div class="container form-layout">
+      <div class="form-intro">
+        <p class="eyebrow left" data-i18n="jobs.eyebrow">Trabaja con nosotros</p>
+        <h2 class="section-title left" data-i18n="jobs.title">Buscamos mecánicos</h2>
+        <p class="form-lead" data-i18n="jobs.lead">¿Eres mecánico, tienes tu propia herramienta y quieres trabajar en BMR? Déjanos tus datos y te contactamos.</p>
+        <ul class="form-perks">
+          <li data-i18n="jobs.perk1">Trabajo en autos europeos, americanos y asiáticos</li>
+          <li data-i18n="jobs.perk2">Equipo que habla español e inglés</li>
+          <li data-i18n="jobs.perk3">Taller en Norcross, GA</li>
+        </ul>
+      </div>
+
+      <form class="bmr-form dark" id="mechanicForm" data-form-type="mechanic_application" novalidate>
+        <div class="form-notice" data-form-notice hidden></div>
+
+        <fieldset>
+          <legend data-i18n="jobs.contact">Tus datos</legend>
+          <div class="form-row">
+            <div class="field">
+              <label for="mc-name" data-i18n="field.name">Nombre completo</label>
+              <input id="mc-name" name="name" type="text" autocomplete="name" maxlength="80" required>
+              <p class="field-error" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="mc-phone" data-i18n="field.phone">Teléfono</label>
+              <input id="mc-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="(770) 000-0000" maxlength="20" required>
+              <p class="field-error" aria-live="polite"></p>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label for="mc-email"><span data-i18n="field.email">Correo</span> <small data-i18n="field.optional">(opcional)</small></label>
+              <input id="mc-email" name="email" type="email" autocomplete="email" maxlength="120">
+              <p class="field-error" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="mc-city" data-i18n="field.city">Ciudad donde vives</label>
+              <input id="mc-city" name="city" type="text" autocomplete="address-level2" maxlength="60" data-i18n-placeholder="ph.city" placeholder="Ej. Norcross" required>
+              <p class="field-error" aria-live="polite"></p>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend data-i18n="jobs.experience">Experiencia</legend>
+          <div class="form-row">
+            <div class="field">
+              <label for="mc-years" data-i18n="field.yearsExp">Años de experiencia</label>
+              <select id="mc-years" name="yearsExperience" required>
+                <option value="" data-i18n="opt.select">Selecciona</option>
+                <option value="0-1" data-i18n="opt.lt1">Menos de 1 año</option>
+                <option value="1-3" data-i18n="opt.1to3">1 a 3 años</option>
+                <option value="3-5" data-i18n="opt.3to5">3 a 5 años</option>
+                <option value="5-10" data-i18n="opt.5to10">5 a 10 años</option>
+                <option value="10+" data-i18n="opt.10plus">Más de 10 años</option>
+              </select>
+              <p class="field-error" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="mc-avail" data-i18n="field.availability">Disponibilidad</label>
+              <select id="mc-avail" name="availability" required>
+                <option value="" data-i18n="opt.select">Selecciona</option>
+                <option value="full_time" data-i18n="opt.fullTime">Tiempo completo</option>
+                <option value="part_time" data-i18n="opt.partTime">Medio tiempo</option>
+                <option value="flexible" data-i18n="opt.flexible">Flexible</option>
+              </select>
+              <p class="field-error" aria-live="polite"></p>
+            </div>
+          </div>
+
+          <div class="field">
+            <span class="label" data-i18n="field.tools">¿Tienes tu propia herramienta?</span>
+            <div class="choice-group" role="radiogroup">
+              <label class="choice"><input type="radio" name="ownTools" value="complete" required><span data-i18n="opt.toolsFull">Sí, completa</span></label>
+              <label class="choice"><input type="radio" name="ownTools" value="partial"><span data-i18n="opt.toolsPartial">Sí, parte</span></label>
+              <label class="choice"><input type="radio" name="ownTools" value="none"><span data-i18n="opt.toolsNone">No</span></label>
+            </div>
+            <p class="field-error" aria-live="polite"></p>
+          </div>
+
+          <div class="field">
+            <span class="label" data-i18n="field.specialties">¿En qué tienes experiencia?</span>
+            <div class="choice-group wrap" data-min-checked="1">
+              <label class="choice"><input type="checkbox" name="specialties" value="brakes"><span data-i18n="svc.brakes.title">Frenos</span></label>
+              <label class="choice"><input type="checkbox" name="specialties" value="suspension"><span data-i18n="svc.suspension.title">Suspensión</span></label>
+              <label class="choice"><input type="checkbox" name="specialties" value="tuneup"><span data-i18n="skill.tuneup">Afinación</span></label>
+              <label class="choice"><input type="checkbox" name="specialties" value="engine"><span data-i18n="skill.engine">Motor</span></label>
+              <label class="choice"><input type="checkbox" name="specialties" value="transmission"><span data-i18n="skill.transmission">Transmisión</span></label>
+              <label class="choice"><input type="checkbox" name="specialties" value="differential"><span data-i18n="skill.differential">Diferenciales</span></label>
+              <label class="choice"><input type="checkbox" name="specialties" value="electrical"><span data-i18n="skill.electrical">Eléctrico</span></label>
+              <label class="choice"><input type="checkbox" name="specialties" value="diagnostic"><span data-i18n="skill.diagnostic">Diagnóstico</span></label>
+              <label class="choice"><input type="checkbox" name="specialties" value="programming"><span data-i18n="skill.programming">Programación de módulos</span></label>
+              <label class="choice"><input type="checkbox" name="specialties" value="emissions"><span data-i18n="skill.emissions">Emisiones</span></label>
+            </div>
+            <p class="field-error" aria-live="polite"></p>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="mc-lang" data-i18n="field.languages">Idiomas que hablas</label>
+              <select id="mc-lang" name="languages" required>
+                <option value="" data-i18n="opt.select">Selecciona</option>
+                <option value="es" data-i18n="opt.langEs">Español</option>
+                <option value="en" data-i18n="opt.langEn">Inglés</option>
+                <option value="es_en" data-i18n="opt.langBoth">Español e inglés</option>
+              </select>
+              <p class="field-error" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="mc-certs"><span data-i18n="field.certs">Certificaciones</span> <small data-i18n="field.optional">(opcional)</small></label>
+              <input id="mc-certs" name="certifications" type="text" maxlength="120" data-i18n-placeholder="ph.certs" placeholder="Ej. ASE A5, A8">
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="mc-msg"><span data-i18n="field.aboutYou">Cuéntanos de ti</span> <small data-i18n="field.optional">(opcional)</small></label>
+            <textarea id="mc-msg" name="message" rows="3" maxlength="600" data-i18n-placeholder="ph.aboutYou" placeholder="Dónde has trabajado, qué marcas conoces mejor..."></textarea>
+            <p class="field-hint"><span data-count-for="mc-msg">0</span>/600</p>
+          </div>
+        </fieldset>
+
+        <div class="hp-field" aria-hidden="true">
+          <label for="mc-website">Website</label>
+          <input id="mc-website" name="website" type="text" tabindex="-1" autocomplete="off">
+        </div>
+
+        <label class="check">
+          <input type="checkbox" name="consent" required>
+          <span data-i18n="field.consentJob">Acepto que BMR Auto Repair me contacte sobre esta solicitud de empleo.</span>
+        </label>
+        <p class="field-error consent-error" aria-live="polite"></p>
+
+        <button type="submit" class="btn btn-gold form-submit">
+          <span data-i18n="jobs.submit">Enviar solicitud</span>
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===================== PIE DE PÁGINA ===================== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <img src="assets/logo.png" alt="BMR Auto Repair" class="footer-logo">
+      <div>
+        <p><strong>BMR Auto Repair</strong></p>
+        <p>5210 Buford Hwy, Norcross, GA 30071</p>
+        <p>David Flores: <a href="tel:+17708261107">770-826-1107</a> · Alex Espinosa: <a href="tel:+16789335583">678-933-5583</a></p>
+        <p class="footer-small">© <span id="year"></span> BMR Auto Repair. <span data-i18n="footer.rights">Todos los derechos reservados.</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/translations.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/forms.js"></script>
+</body>
+</html>
